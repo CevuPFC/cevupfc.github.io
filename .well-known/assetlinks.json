@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "rs.glas.app",
+        "sha256_cert_fingerprints": ["CE:DD:C3:91:06:52:70:53:71:0C:CB:2B:3D:01:91:3C:CE:0B:03:95:1E:DC:DE:8A:F7:D0:11:AB:A2:17:1F:E6"]
+      }
+    }]
